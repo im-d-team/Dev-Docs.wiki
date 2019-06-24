@@ -1,5 +1,3 @@
-JavaScript
-
 - [Aync-Await](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Async-Await.md)
 - [디스트럭처링](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Destructuring_Assignment.md)
 - [Spread Operator](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Spread_Operator.md)
@@ -10,7 +8,7 @@ JavaScript
 
 ---
 
-- [AMD와 CommonJS](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/AMD%EC%99%80%20CommonJS.md)
+ [AMD와 CommonJS](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/AMD%EC%99%80%20CommonJS.md)
 - [Call By Value VS Call By Reference](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/CallByReference.md)
 - [Callback Hell](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Callback.md)
 - [Control CSSOM](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Control_CSSOM.md)
