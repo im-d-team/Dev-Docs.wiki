@@ -1,6 +1,6 @@
-Welcome to the Dev-Docs wiki!
+Welcome to the Dev-Docs
 
-## 📚 Category(현재)
+## 📚 Category
 
 - [Browser](https://github.com/Im-D/Dev-Docs/wiki/Browser)
 - [Design Pattern](https://github.com/Im-D/Dev-Docs/wiki/Design-Pattern)
