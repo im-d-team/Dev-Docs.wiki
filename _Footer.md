@@ -1,1 +1,1 @@
-<sup>Made by **[Im-D Members](https://github.com/Im-D/Dev-Docs/graphs/contributors)**</sup> / <sup>Copyright (c) 2019 **[Im-D](https://github.com/Im-D)**</sup>
+<sup>Made by **[Im-D Members](https://github.com/Im-D/Dev-Docs/graphs/contributors)**</sup>  <sup>/ Copyright (c) 2019 **[Im-D](https://github.com/Im-D)**</sup>
