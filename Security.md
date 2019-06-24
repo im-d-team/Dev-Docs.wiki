@@ -1,5 +1,3 @@
-Security
-
 - [CORS(Cross-Origin Resource Sharing)](<https://github.com/Im-D/Dev-Docs/blob/master/Security/CORS(Cross-Origin%20Resource%20Sharing).md>)
 - [HTTPS와 SSL](https://github.com/Im-D/Dev-Docs/blob/master/Security/HTTPS%EC%99%80%20SSL.md)
 - [XSS와 CSRF](https://github.com/Im-D/Dev-Docs/blob/master/Security/XSS%EC%99%80%20CSRF.md)
