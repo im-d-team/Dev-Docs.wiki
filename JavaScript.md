@@ -34,6 +34,7 @@
 - [this 더알아보기](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Learning_more_about_this.md)
 - [JS-Module](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Module.md)
 - [Mouse Event](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/MouseEvent.md)
+- [Object.create()& Object().assign()](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Object.create%26Object.assign.md)
 - [Optional Chaining](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Optional_Chaining.md)
 - [Promise1](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Promise1.md)
 - [Promise2](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Promise2.md)
