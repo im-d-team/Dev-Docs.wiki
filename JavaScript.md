@@ -40,6 +40,7 @@
 - [프로미스 패턴](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/PromisePattern.md)
 - [Proxy Object](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Proxy.md)
 - [Reduce](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Reduce.md)
+- [정규 표현식(Regular Expressions)](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Regular_Expressions.md)
 - [Redux State 정규화(Normalization)](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Redux%20State%20%EC%A0%95%EA%B7%9C%ED%99%94.md)
 - [Some과 Every](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Some_Every.md)
 - [Sync & Async, Multi & Single Thread](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/Sync%26Async_Multi%26Single_Thread.md)
