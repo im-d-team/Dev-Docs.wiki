@@ -56,7 +56,7 @@
 - [이벤트 위임(Event Delegation)](<https://github.com/Im-D/Dev-Docs/blob/master/Javascript/%EC%9D%B4%EB%B2%A4%ED%8A%B8%20%EC%9C%84%EC%9E%84(Event%20Delegation).md>)
 - [클래스(class)](<https://github.com/Im-D/Dev-Docs/blob/master/Javascript/%ED%81%B4%EB%9E%98%EC%8A%A4(class).md>)
 - [함수 선언](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/%ED%95%A8%EC%88%98%20%EC%84%A0%EC%96%B8.md)
-
+- [배열 내장함수](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/배열%20내장함수.md)
 
 
 
