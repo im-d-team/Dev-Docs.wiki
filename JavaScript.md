@@ -5,7 +5,7 @@
 - [Number_isNaN](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Number_isNaN.md)
 - [Spread Operator](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Spread_Operator.md)
 - [Tagged Template Literals](https://github.com/Im-D/Dev-Docs/blob/master/ECMAScript/Tagged_Template_Literals.md)
-
+- [ES Module in browsers](https://github.com/eugene94/Dev-Docs/blob/master/ECMAScript/ES6-module-in-Browser.md)
 ---
 
 - [AMD와 CommonJS](https://github.com/Im-D/Dev-Docs/blob/master/Javascript/AMD%EC%99%80%20CommonJS.md)
