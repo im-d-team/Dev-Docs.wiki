@@ -1,4 +1,4 @@
-- [정적 타이핑](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/정적%20타이핑.md)
-- [클래스(class)](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/클래스(class).md)
 - [인터페이스(Interface)](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/인터페이스(Interface).md)
+- [정적 타이핑](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/정적%20타이핑.md)
 - [제네릭(Genenric)](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/제네릭(Generic).md)
+- [클래스(class)](https://github.com/Im-D/Dev-Docs/blob/master/Typescript/클래스(class).md)

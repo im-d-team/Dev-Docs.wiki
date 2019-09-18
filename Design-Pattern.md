@@ -1,4 +1,4 @@
 - [MVC, MVP, MVVM](https://github.com/Im-D/Dev-Docs/blob/master/Design_Pattern/MVC_MVP_MVVM.md)
 - [Memoization](https://github.com/Im-D/Dev-Docs/blob/master/Design_Pattern/Memoization.md)
+- [RxJS](https://github.com/Im-D/Dev-Docs/blob/master/Design_Pattern/RxJS.md)
 - [Throttle and Debounce](https://github.com/Im-D/Dev-Docs/blob/master/Design_Pattern/Throttle%20and%20Debounce.md)
-- [FEConf2017_RxJS](https://github.com/Im-D/Dev-Docs/blob/master/Design_Pattern/RxJS.md)
